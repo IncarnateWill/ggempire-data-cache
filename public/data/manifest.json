@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T03:27:02.218Z",
+  "updatedAt": "2026-11-30T15:25:34.785Z",
   "generatedBy": "GitHub Actions",
   "languages": [
     "en",
@@ -28,12 +28,12 @@
     "tr"
   ],
   "empire": {
-    "itemVersion": "790.06",
+    "itemVersion": "790.09",
     "itemVersionUrl": "/data/empire/ItemsVersion.properties",
     "itemsUrl": "/data/empire/items_latest.json",
-    "archivedItemsUrl": "/data/empire/items/items_790_06.json",
-    "originalItemsUrl": "https://empire-html5.goodgamestudios.com/default/items/items_v790.06.json",
-    "archivedItemsSha256": "dce52c79d29a57e71e6bb13e5f72617e14350eab00a6ae443579b55c59f5cd1c"
+    "archivedItemsUrl": "/data/empire/items/items_790_09.json",
+    "originalItemsUrl": "https://empire-html5.goodgamestudios.com/default/items/items_v790.09.json",
+    "archivedItemsSha256": "4af5ccfc426181e280d28c2b10781768ee9827d0cfa8f43b2786b047ffcba12f"
   },
   "language": {
     "version": "4437",
@@ -69,26 +69,26 @@
   "e4k": {
     "source": "e4k",
     "releaseChannel": "live",
-    "appVersion": "4145051",
-    "appStoreVersion": "4.145.51",
-    "appStoreLoaderVersion": "4145051",
+    "appVersion": "4146033",
+    "appStoreVersion": "4.146.33",
+    "appStoreLoaderVersion": "4146033",
     "loaderSource": "app-store",
-    "itemVersion": "789.RC.07",
+    "itemVersion": "790.RC.03",
     "appstoreUrl": "/data/e4k/appstore.json",
     "versionsUrl": "/data/e4k/versions.json",
     "itemsUrl": "/data/e4k/items_latest.json",
-    "archivedItemsUrl": "/data/e4k/items/items_4145051_789_RC_07.json",
-    "originalVersionsUrl": "https://media-s3.goodgamestudios.com/loader/4145051/versions.json",
-    "originalItemsUrl": "https://media-s3.goodgamestudios.com/loader/4145051/itemsXML/items_789_RC_07.ggs",
-    "archivedItemsSha256": "cccd562b9383349f1baee4c59a9ec1e8618d6f4184a1f2b04a030d8e2d965b29"
+    "archivedItemsUrl": "/data/e4k/items/items_4146033_790_RC_03.json",
+    "originalVersionsUrl": "https://media-s3.goodgamestudios.com/loader/4146033/versions.json",
+    "originalItemsUrl": "https://media-s3.goodgamestudios.com/loader/4146033/itemsXML/items_790_RC_03.ggs",
+    "archivedItemsSha256": "ca5d6970f5596516e9285861b0bb3464f8bc5b457c2f7f06d891f006dcd0e7fe"
   },
   "empireDll": {
     "available": true,
-    "version": "b0936cf830f96901fca8",
+    "version": "1f38cd64732e9519fb9d",
     "source": "empire-index-preload",
     "versionUrl": "/data/empire/dll/version.json",
     "dllUrl": "/data/empire/dll/ggs.dll.latest.js",
     "originalIndexUrl": "https://empire-html5.goodgamestudios.com/default/index.html",
-    "originalDllUrl": "https://empire-html5.goodgamestudios.com/default/dll/ggs.dll.b0936cf830f96901fca8.js"
+    "originalDllUrl": "https://empire-html5.goodgamestudios.com/default/dll/ggs.dll.1f38cd64732e9519fb9d.js"
   }
 }
